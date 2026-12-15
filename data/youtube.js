@@ -7,14 +7,14 @@ window.ZW_YT = {
    "id": "an2qIxvemgE",
    "title": "FD Withdrawal Before Maturity | Stable Money",
    "published": "2026-02-06",
-   "views": 13364,
+   "views": 13404,
    "short": true
   },
   {
    "id": "k9hs69DjG4k",
    "title": "Stable Money App Par FD Booking Kaise Kare?",
    "published": "2026-02-05",
-   "views": 34994,
+   "views": 35011,
    "short": true
   },
   {
@@ -28,7 +28,7 @@ window.ZW_YT = {
    "id": "6OPZ6TFsB4w",
    "title": "RD Top-Up vs FD | Which Is Better for Your Money? | Part 4",
    "published": "2026-01-11",
-   "views": 7595,
+   "views": 7636,
    "short": true
   },
   {
@@ -42,7 +42,7 @@ window.ZW_YT = {
    "id": "QZ4T-Ectcio",
    "title": "RD Top-Up Explained in Simple Words | Part 2",
    "published": "2026-01-09",
-   "views": 432,
+   "views": 434,
    "short": true
   },
   {
@@ -56,7 +56,7 @@ window.ZW_YT = {
    "id": "ZBeH_oXL8CA",
    "title": "How to Withdraw FD from Stable Money | Live Demo (Part 2)",
    "published": "2026-01-06",
-   "views": 8226,
+   "views": 8233,
    "short": true
   },
   {
@@ -70,14 +70,14 @@ window.ZW_YT = {
    "id": "CNWr9qtB8s0",
    "title": "Stable Money App Par FD Booking (Live App Demo)",
    "published": "2026-01-02",
-   "views": 1088,
+   "views": 1096,
    "short": true
   },
   {
    "id": "R2BTZON99oU",
    "title": "FD Se Monthly Income? 99% Log Ye Trick Miss Karte Hain",
    "published": "2025-12-30",
-   "views": 91191,
+   "views": 91509,
    "short": true
   },
   {
@@ -91,14 +91,14 @@ window.ZW_YT = {
    "id": "Pi0_dJyn_QQ",
    "title": "How to Withdraw FD from Stable Money (Live Proof) ✅ #tipsandtricks",
    "published": "2025-12-15",
-   "views": 83446,
+   "views": 83689,
    "short": true
   },
   {
    "id": "AtPbzFYsAuk",
    "title": "Stable Money App Se FD Kaise Kare? (₹5 Lakh FD Trick!)",
    "published": "2025-12-14",
-   "views": 259859,
+   "views": 260439,
    "short": true
   },
   {
@@ -114,7 +114,7 @@ window.ZW_YT = {
  "subscribers": 7540,
  "subscribersText": "7.47K",
  "videoCount": 277,
- "recentViews": 503458,
- "updated": "2026-12-14",
- "totalViews": 4070155
+ "recentViews": 504714,
+ "updated": "2026-12-15",
+ "totalViews": 4073258
 };
