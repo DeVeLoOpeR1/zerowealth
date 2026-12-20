@@ -7,114 +7,114 @@ window.ZW_YT = {
    "id": "an2qIxvemgE",
    "title": "FD Withdrawal Before Maturity | Stable Money",
    "published": "2026-02-06",
-   "views": 13452,
+   "views": 13502,
    "short": true
   },
   {
    "id": "k9hs69DjG4k",
    "title": "Stable Money App Par FD Booking Kaise Kare?",
    "published": "2026-02-05",
-   "views": 35036,
+   "views": 35063,
    "short": true
   },
   {
    "id": "_QucaJesPU4",
    "title": "How to Withdraw FD Instantly? (Live Demo)",
    "published": "2026-02-03",
-   "views": 952,
+   "views": 958,
    "short": true
   },
   {
    "id": "6OPZ6TFsB4w",
    "title": "RD Top-Up vs FD | Which Is Better for Your Money? | Part 4",
    "published": "2026-01-11",
-   "views": 7698,
+   "views": 7765,
    "short": true
   },
   {
    "id": "04kjCsIMd3I",
    "title": "Who Should Use RD Top-Up? Investors Must Know | Part 3",
    "published": "2026-01-10",
-   "views": 354,
+   "views": 357,
    "short": true
   },
   {
    "id": "QZ4T-Ectcio",
    "title": "RD Top-Up Explained in Simple Words | Part 2",
    "published": "2026-01-09",
-   "views": 446,
+   "views": 456,
    "short": true
   },
   {
    "id": "xtUucRNVe7Q",
    "title": "FD Investors Are Missing This RD Feature | Part 1",
    "published": "2026-01-07",
-   "views": 294,
+   "views": 296,
    "short": true
   },
   {
    "id": "ZBeH_oXL8CA",
    "title": "How to Withdraw FD from Stable Money | Live Demo (Part 2)",
    "published": "2026-01-06",
-   "views": 8263,
+   "views": 8284,
    "short": true
   },
   {
    "id": "X9sAzeHtMqs",
    "title": "The BEST way to store an Emergency Fund in 2026",
    "published": "2026-01-03",
-   "views": 342,
+   "views": 343,
    "short": true
   },
   {
    "id": "CNWr9qtB8s0",
    "title": "Stable Money App Par FD Booking (Live App Demo)",
    "published": "2026-01-02",
-   "views": 1103,
+   "views": 1116,
    "short": true
   },
   {
    "id": "R2BTZON99oU",
    "title": "FD Se Monthly Income? 99% Log Ye Trick Miss Karte Hain",
    "published": "2025-12-30",
-   "views": 92343,
+   "views": 92901,
    "short": true
   },
   {
    "id": "uia4QxBej9g",
    "title": "iPad 11 (2025) Real Upgrade or Skip? 40s Review",
    "published": "2025-12-29",
-   "views": 514,
+   "views": 515,
    "short": true
   },
   {
    "id": "Pi0_dJyn_QQ",
    "title": "How to Withdraw FD from Stable Money (Live Proof) ✅ #tipsandtricks",
    "published": "2025-12-15",
-   "views": 84109,
+   "views": 84419,
    "short": true
   },
   {
    "id": "AtPbzFYsAuk",
    "title": "Stable Money App Se FD Kaise Kare? (₹5 Lakh FD Trick!)",
    "published": "2025-12-14",
-   "views": 261415,
+   "views": 262196,
    "short": true
   },
   {
    "id": "FbFsHnKLB5s",
    "title": "Stable Money App Se FD Kaise Kare? (₹5 Lakh FD Trick!)",
    "published": "2025-12-13",
-   "views": 814,
+   "views": 820,
    "short": false
   }
  ],
  "name": "Zero Wealth",
  "source": "api",
- "subscribers": 7540,
+ "subscribers": 7550,
  "subscribersText": "7.47K",
  "videoCount": 277,
- "recentViews": 507135,
- "updated": "2026-12-19",
- "totalViews": 4080064
+ "recentViews": 508991,
+ "updated": "2026-12-20",
+ "totalViews": 4080924
 };
