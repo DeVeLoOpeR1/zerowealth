@@ -7,28 +7,28 @@ window.ZW_YT = {
    "id": "an2qIxvemgE",
    "title": "FD Withdrawal Before Maturity | Stable Money",
    "published": "2026-02-06",
-   "views": 13502,
+   "views": 13532,
    "short": true
   },
   {
    "id": "k9hs69DjG4k",
    "title": "Stable Money App Par FD Booking Kaise Kare?",
    "published": "2026-02-05",
-   "views": 35063,
+   "views": 35075,
    "short": true
   },
   {
    "id": "_QucaJesPU4",
    "title": "How to Withdraw FD Instantly? (Live Demo)",
    "published": "2026-02-03",
-   "views": 958,
+   "views": 960,
    "short": true
   },
   {
    "id": "6OPZ6TFsB4w",
    "title": "RD Top-Up vs FD | Which Is Better for Your Money? | Part 4",
    "published": "2026-01-11",
-   "views": 7765,
+   "views": 7801,
    "short": true
   },
   {
@@ -42,7 +42,7 @@ window.ZW_YT = {
    "id": "QZ4T-Ectcio",
    "title": "RD Top-Up Explained in Simple Words | Part 2",
    "published": "2026-01-09",
-   "views": 456,
+   "views": 460,
    "short": true
   },
   {
@@ -56,7 +56,7 @@ window.ZW_YT = {
    "id": "ZBeH_oXL8CA",
    "title": "How to Withdraw FD from Stable Money | Live Demo (Part 2)",
    "published": "2026-01-06",
-   "views": 8284,
+   "views": 8288,
    "short": true
   },
   {
@@ -70,14 +70,14 @@ window.ZW_YT = {
    "id": "CNWr9qtB8s0",
    "title": "Stable Money App Par FD Booking (Live App Demo)",
    "published": "2026-01-02",
-   "views": 1116,
+   "views": 1121,
    "short": true
   },
   {
    "id": "R2BTZON99oU",
    "title": "FD Se Monthly Income? 99% Log Ye Trick Miss Karte Hain",
    "published": "2025-12-30",
-   "views": 92901,
+   "views": 93239,
    "short": true
   },
   {
@@ -91,21 +91,21 @@ window.ZW_YT = {
    "id": "Pi0_dJyn_QQ",
    "title": "How to Withdraw FD from Stable Money (Live Proof) ✅ #tipsandtricks",
    "published": "2025-12-15",
-   "views": 84419,
+   "views": 84579,
    "short": true
   },
   {
    "id": "AtPbzFYsAuk",
    "title": "Stable Money App Se FD Kaise Kare? (₹5 Lakh FD Trick!)",
    "published": "2025-12-14",
-   "views": 262196,
+   "views": 262706,
    "short": true
   },
   {
    "id": "FbFsHnKLB5s",
    "title": "Stable Money App Se FD Kaise Kare? (₹5 Lakh FD Trick!)",
    "published": "2025-12-13",
-   "views": 820,
+   "views": 826,
    "short": false
   }
  ],
@@ -114,7 +114,7 @@ window.ZW_YT = {
  "subscribers": 7550,
  "subscribersText": "7.47K",
  "videoCount": 277,
- "recentViews": 508991,
- "updated": "2026-12-20",
- "totalViews": 4080924
+ "recentViews": 510098,
+ "updated": "2026-12-21",
+ "totalViews": 4084256
 };
