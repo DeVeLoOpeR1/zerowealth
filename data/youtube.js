@@ -111,10 +111,10 @@ window.ZW_YT = {
  ],
  "name": "Zero Wealth",
  "source": "api",
- "subscribers": 7560,
+ "subscribers": 7570,
  "subscribersText": "7.47K",
  "videoCount": 277,
  "recentViews": 510098,
- "updated": "2026-12-31",
- "totalViews": 4105476
+ "updated": "2027-01-01",
+ "totalViews": 4107371
 };
