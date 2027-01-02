@@ -115,6 +115,6 @@ window.ZW_YT = {
  "subscribersText": "7.47K",
  "videoCount": 277,
  "recentViews": 510098,
- "updated": "2027-01-01",
- "totalViews": 4107371
+ "updated": "2027-01-02",
+ "totalViews": 4109541
 };
